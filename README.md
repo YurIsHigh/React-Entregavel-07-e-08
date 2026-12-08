@@ -33,7 +33,7 @@ src/
 - [GitHub REST API](https://docs.github.com/pt/rest)
 - [Vercel](https://vercel.com/) (Hospedagem e CI/CD)
 
-## REFLEXÃO
+## REFLEXÃO 1
 
 Qual a importância de separar as páginas (`pages`) dos componentes reutilizáveis (`components`) e da lógica de API (`services`) em um projeto React que está crescendo?
 
@@ -55,3 +55,19 @@ Isolar as chamadas HTTP em `services/api.js` desacopla a interface da fonte de d
 
 ## VERSÃO MOBILE:
 <img width="592" height="962" alt="Captura de tela 2026-12-08 154853" src="https://github.com/user-attachments/assets/4c0f573a-2903-4452-9431-a91f738e5470" />
+
+## COMO RODAR LOCALMENTE
+
+Acesse: http://localhost:5173/
+
+## REFLEXÃO 2
+
+Qual o impacto de ter um projeto documentado e publicado no seu portfólio como desenvolvedor? Por que o README é a primeira coisa que um recrutador lê?
+
+Prova prática de execução ponta a ponta:
+
+Manter um projeto publicado online transforma código local em um produto real acessível por qualquer pessoa em um clique. Isso demonstra que o desenvolvedor domina não apenas a escrita de componentes, mas todo o ciclo de entrega: estruturação de arquitetura, tratamento de erros de rede, responsividade, build de produção e configuração de deploy.
+
+Por que o README.md é a porta de entrada para recrutadores e líderes técnicos:
+
+Recrutadores e avaliadores técnicos analisam dezenas de repositórios em pouco tempo e raramente clonam um projeto para instalar dependências antes de avaliá-lo. O README.md funciona como o cartão de visitas e resumo executivo do repositório: em poucos segundos, ele comunica qual problema a aplicação resolve, quais tecnologias foram aplicadas, como a arquitetura foi organizada e fornece o link direto para testar o resultado funcionando. Um README claro também evidencia capacidade de comunicação técnica e cuidado com a manutenção do software — habilidades essenciais para trabalho em equipe.
