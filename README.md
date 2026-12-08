@@ -17,6 +17,22 @@ src/
 
 ```
 
+## FUNCIONALIDADES
+
+- **Navegação SPA Multi-página:** Roteamento fluido sem recarregamento de página utilizando `BrowserRouter`, `Routes`, `NavLink` e layout compartilhado com `<Outlet />`.
+- **Consumo de API Pública:** Integração assíncrona (`async/await` + `fetch`) com a API do GitHub isolada na camada `services/api.js`, com tratamento de estados de *Loading*, *Error* e busca dinâmica.
+- **Tema Claro e Escuro (Dark Mode):** Gerenciamento de estado global via **Context API** (`ThemeContext` + hook customizado `useTheme`) com persistência automática no `localStorage`.
+- **Design Responsivo:** Interface adaptável para dispositivos móveis, tablets e desktops utilizando classes utilitárias do Tailwind CSS.
+
+## TECNOLOGIAS UTILIZADAS
+
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [React Router DOM](https://reactrouter.com/)
+- [GitHub REST API](https://docs.github.com/pt/rest)
+- [Vercel](https://vercel.com/) (Hospedagem e CI/CD)
+
 ## REFLEXÃO
 
 Qual a importância de separar as páginas (`pages`) dos componentes reutilizáveis (`components`) e da lógica de API (`services`) em um projeto React que está crescendo?
@@ -29,3 +45,13 @@ Componentes como `Button` e `Card` ficam agnósticos ao contexto de onde são us
 As páginas funcionam como orquestradoras: elas organizam o layout da rota, conectam os estados da tela e combinam os componentes menores, tornando fácil visualizar o que cada URL entrega ao usuário.
 3. **Manutenibilidade e Isolamento de Dados (`services`):**
 Isolar as chamadas HTTP em `services/api.js` desacopla a interface da fonte de dados. Se o endpoint da API mudar, se for necessário adicionar cabeçalhos de autenticação ou trocar `fetch` por `axios`, a alteração ocorre exclusivamente na camada de serviço, sem precisar mexer no JSX das páginas ou dos componentes.
+
+---
+
+## DEMONSTRAÇÃO
+
+## VERSÃO DESKTOP:
+<img width="1917" height="1025" alt="Captura de tela 2026-12-08 154735" src="https://github.com/user-attachments/assets/bb528cb3-5ba3-4706-a446-773e5773380a" />
+
+## VERSÃO MOBILE:
+<img width="592" height="962" alt="Captura de tela 2026-12-08 154853" src="https://github.com/user-attachments/assets/4c0f573a-2903-4452-9431-a91f738e5470" />
